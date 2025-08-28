@@ -1,0 +1,157 @@
+.profile-container {
+  max-width: 480px;
+  margin: 2rem auto;
+  background: #fff;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: #222;
+}
+
+.profile-container h2 {
+  text-align: center;
+  margin-bottom: 1.5rem;
+  font-weight: 700;
+  color: #222;
+}
+
+label {
+  display: block;
+  margin-bottom: 0.6rem;
+  font-weight: 600;
+  font-size: 1rem;
+  color: #444;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="file"] {
+  width: 100%;
+  padding: 0.5rem 0.7rem;
+  margin-bottom: 1.2rem;
+  border: 1.5px solid #ddd;
+  border-radius: 6px;
+  font-size: 1rem;
+  transition: border-color 0.25s ease;
+  user-select: text;
+  -webkit-user-select: text; /* Safari/iOS */
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+input[type="file"]:focus {
+  outline: none;
+  border-color: #007bff;
+  box-shadow: 0 0 4px rgba(0, 123, 255, 0.5);
+  background-color: #f8fcff;
+}
+
+.profile-pic-preview,
+.profile-pic-display {
+  display: block;
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 50%;
+  margin: 1rem auto;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.15);
+  border: 3px solid #007bff;
+  user-select: none;
+  -webkit-user-select: none; /* Safari/iOS */
+}
+
+.profile-pic-placeholder {
+  width: 120px;
+  height: 120px;
+  background-color: #e3e3e3;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #666;
+  margin: 1rem auto;
+  font-size: 0.95rem;
+  font-style: italic;
+  border: 3px dashed #ccc;
+}
+
+button {
+  cursor: pointer;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 1rem;
+  padding: 0.65rem 1.2rem;
+  border: none;
+  transition: background-color 0.3s ease;
+  user-select: none;
+  -webkit-user-select: none; /* Safari/iOS */
+  user-select: none;
+  margin-right: 0.7rem;
+  margin-top: 0.8rem;
+}
+
+button:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.btn-cancel {
+  background-color: #6c757d;
+  color: white;
+}
+
+.btn-cancel:hover:not(:disabled) {
+  background-color: #565e64;
+}
+
+button:not(.btn-cancel):not(.btn-logout):not(.btn-delete-pic) {
+  background-color: #007bff;
+  color: white;
+}
+
+button:not(.btn-cancel):not(.btn-logout):not(.btn-delete-pic):hover:not(:disabled) {
+  background-color: #0056b3;
+}
+
+.btn-delete-pic {
+  background-color: #dc3545;
+  color: white;
+  padding: 0.4rem 1rem;
+  font-size: 0.9rem;
+  margin-top: 0.5rem;
+  display: inline-block;
+  border-radius: 20px;
+  box-shadow: 0 2px 6px rgba(220, 53, 69, 0.5);
+}
+
+.btn-delete-pic:hover {
+  background-color: #a71d2a;
+  box-shadow: 0 3px 8px rgba(167, 29, 42, 0.7);
+}
+
+.btn-logout {
+  background-color: #dc3545;
+  color: white;
+  border: none;
+  padding: 0.7rem 1.2rem;
+  font-weight: 600;
+  border-radius: 6px;
+  cursor: pointer;
+  display: block;
+  width: 100%;
+  margin-top: 2rem;
+  box-shadow: 0 3px 8px rgba(220, 53, 69, 0.5);
+}
+
+.btn-logout:hover {
+  background-color: #a71d2a;
+  box-shadow: 0 4px 10px rgba(167, 29, 42, 0.7);
+}
+
+p {
+  font-size: 1.1rem;
+  margin: 0.4rem 0;
+  text-align: center;
+  color: #303030;
+}

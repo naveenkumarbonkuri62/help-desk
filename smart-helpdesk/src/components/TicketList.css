@@ -1,0 +1,82 @@
+.ticket-list-container {
+  max-width: 800px;
+  margin: 2rem auto;
+  padding: 1rem;
+  background-color: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0px 2px 8px rgba(0, 0, 0, 0.1);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.btn-create {
+  display: inline-block;
+  margin-bottom: 1rem;
+  padding: 0.6rem 1.2rem;
+  background-color: #007bff;
+  border-radius: 6px;
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+  transition: background-color 0.3s ease;
+  user-select: none;
+}
+
+.btn-create:hover {
+  background-color: #0056b3;
+}
+
+.ticket-item {
+  margin-bottom: 1rem;
+  padding: 1rem;
+  border-bottom: 1px solid #e0e0e0;
+  transition: background-color 0.2s ease;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.ticket-item:hover {
+  background-color: #f0f8ff;
+}
+
+.ticket-item a {
+  text-decoration: none;
+  color: #333333;
+  font-size: 1.1rem;
+  font-weight: 600;
+  flex-grow: 1;
+}
+
+.ticket-item a:hover {
+  text-decoration: underline;
+  color: #0056b3;
+}
+
+.escalation-badge {
+  background-color: #dc3545;
+  color: white;
+  font-weight: bold;
+  padding: 0.2rem 0.5rem;
+  border-radius: 4px;
+  margin-left: 10px;
+  font-size: 0.85rem;
+  user-select: none;
+}
+
+/* Responsive adjustments */
+@media (max-width: 600px) {
+  .ticket-list-container {
+    margin: 1rem;
+    padding: 0.8rem;
+  }
+
+  .btn-create {
+    padding: 0.5rem 1rem;
+    font-size: 0.9rem;
+  }
+
+  .ticket-item a {
+    font-size: 1rem;
+  }
+}

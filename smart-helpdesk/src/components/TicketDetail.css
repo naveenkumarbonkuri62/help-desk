@@ -1,0 +1,33 @@
+.ticket-detail-container {
+  max-width: 700px;
+  margin: 2rem auto;
+  padding: 1.5rem;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  font-family: Arial, sans-serif;
+}
+
+.ticket-detail-container h2 {
+  margin-bottom: 1rem;
+  color: #333;
+}
+
+.ticket-detail-container p {
+  margin-bottom: 0.75rem;
+  color: #555;
+}
+
+.btn-back {
+  margin-top: 1rem;
+  display: inline-block;
+  padding: 0.5rem 1.2rem;
+  background-color: #007bff;
+  color: white;
+  text-decoration: none;
+  border-radius: 6px;
+}
+
+.btn-back:hover {
+  background-color: #0056b3;
+}
